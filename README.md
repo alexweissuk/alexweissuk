@@ -1,5 +1,4 @@
 # Alexander Weiss
-
 Comparative psychologist, quantitative researcher, shark enthusiast. My work focuses on personality psychology, psychometrics, behavioral genetics, subjective well-being, aging, and health across humans, nonhuman primates, and other species.
 
 ### Affiliations
