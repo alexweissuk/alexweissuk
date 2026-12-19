@@ -6,7 +6,7 @@ Comparative psychologist, quantitative researcher, shark enthusiast. My work foc
 - **Mercy University**
 
 ### Roles
-- **Editor-in-Chief** *Journal of Methods and Measurement in the Social Sciences*
+- **Editor-in-Chief** [*Journal of Methods and Measurement in the Social Sciences*](https://journals.librarypublishing.arizona.edu/jmmss/)
 - **Program Director** M.S. Psychology, Mercy University
 
 ### Links
