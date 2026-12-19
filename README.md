@@ -2,8 +2,13 @@
 
 Comparative psychologist, quantitative researcher, shark enthusiast. My work focuses on personality psychology, psychometrics, behavioral genetics, subjective well-being, aging, and health across humans, nonhuman primates, and other species.
 
-### University of Edinburgh; Mercy University
-### Editor-in-Chief: *Journal of Methods and Measurement in the Social Sciences*
+### Affiliations
+- University of Edinburgh
+- Mercy University
+
+### Roles
+- **Editor-in-Chief** *Journal of Methods and Measurement in the Social Sciences*
+- **Program Director** Mercy University M.S. Psychology
 
 ### Links
 - [CV](https://github.com/alexweissuk/cv)
