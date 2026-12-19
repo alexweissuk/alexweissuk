@@ -8,7 +8,7 @@ Comparative psychologist, quantitative researcher, shark enthusiast. My work foc
 
 ### Roles
 - **Editor-in-Chief** *Journal of Methods and Measurement in the Social Sciences*
-- **Program Director** Mercy University M.S. Psychology
+- **Program Director** M.S. Psychology, Mercy University
 
 ### Links
 - [Resume](https://github.com/alexweissuk/resume)
@@ -17,9 +17,9 @@ Comparative psychologist, quantitative researcher, shark enthusiast. My work foc
 - [OSF](https://osf.io/d372x/)
 
 ### Stack
-- **Statistics:** R (Base R), SAS, Mplus, SPSS
-- **Authoring:** LaTeX, R Markdown, Quarto, knitr
-- **Environment:** Emacs (ESS, AUCTeX, polymode, Magit)
 - **OS:** Windows, Linux
+- **Tools:** Emacs (ESS, AUCTeX, polymode, Magit), Git
+- **Statistics:** R (Base R), SAS, Mplus, SPSS
+- **Authoring:** LaTeX, Bib(La)TeX, Markdown, Quarto, knitr
 
 Selected repositories pinned below.
