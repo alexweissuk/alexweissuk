@@ -10,8 +10,8 @@ Comparative psychologist, quantitative researcher, shark enthusiast. My work foc
 - **Program Director** M.S. Psychology, Mercy University
 
 ### Links
-- [Resume](https://github.com/alexweissuk/resume)
-- [Academic CV](https://github.com/alexweissuk/My-Academic-CV)
+- [Resume](https://github.com/alexweissuk/My-Academic-CV/blob/master/resume.pdf)
+- [Academic CV](https://github.com/alexweissuk/My-Academic-CV/blob/master/cv.pdf)
 - [Google Scholar](https://scholar.google.com/citations?user=cdjTDXEAAAAJ)
 - [OSF](https://osf.io/d372x/)
 
